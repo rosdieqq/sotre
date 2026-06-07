@@ -1,0 +1,18 @@
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  images: {
+    remotePatterns: [
+      { protocol: "https", hostname: "images.unsplash.com" },
+      { protocol: "https", hostname: "scontent.cdninstagram.com" },
+      { protocol: "https", hostname: "instagram.fiev25-1.fna.fbcdn.net" }
+    ]
+  },
+  experimental: {
+    serverActions: {
+      bodySizeLimit: "8mb"
+    }
+  }
+};
+
+export default nextConfig;
